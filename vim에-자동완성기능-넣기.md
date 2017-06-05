@@ -38,4 +38,4 @@ call vundle#end()
 filetype plugin indent on    
 
 vim에디터에서 `:VundleInstall`을 입력하여 설치완료한다.  
-이제 당신은 vim을 개조해서 쓰는 리눅스 초고수!☆
+이제 당신은 vim에서도 자동완성으로 쾌-적한 개발을 할 수 있는 리눅스 초고수!☆
