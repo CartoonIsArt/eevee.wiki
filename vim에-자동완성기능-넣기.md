@@ -1,6 +1,10 @@
 # 자 동 완 성 !
 
-![autocomplete](https://cia.kw.ac.kr/media/87315bf0-564e-4a4d-ab1e-77342fb7b71b.gif)
+![autocomplete](https://cia.kw.ac.kr/media/87315bf0-564e-4a4d-ab1e-77342fb7b71b.gif)  
+vim에 자동완성 플러그인을 설치할 것이다.  
+그런데 vim은 플러그인을 관리, 설치하는 기능을 제공하지 않으므로 플러그인을 관리하는 플러그인을 먼저 설치해야 한다.  
+
+그러니까 플러그인을 관리하는 플러그인을 설치하고 그 플러그인으로 자동완성 플러그인을 설치하면 되는 것이다.  
 
 ## Vundle 다운로드  
 Vundle은 vim확장 프로그램을 설치하기 편하게 해주는 툴이다.  
