@@ -15,7 +15,7 @@ Vundle은 vim에서 플러그인을 쉽게 설치할 수 있게 해주는 플러
     $ git clone https://github.com/VundleVim/Vundle.vim.git ~/.vim/bundle/Vundle.vim
 
 ## YouCompleteMe 다운로드  
-YCM(YouCompleteMe)는 vim에서 자동완성을 구현한 확장 프로그램이다.  
+YCM(YouCompleteMe)는 vim에서 자동완성을 가능하게 해주는 플러그인이다.  
 
     $ sudo apt install build-essential cmake python-dev python3-dev -y 
     $ git clone https://github.com/Valloric/YouCompleteMe.git ~/.vim/bundle/YouCompleteMe
