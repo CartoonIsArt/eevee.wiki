@@ -28,8 +28,8 @@ YCM(YouCompleteMe)는 vim에서 자동완성을 가능하게 해주는 플러그
 
 set nocompatible              
 filetype off                 
-set rtp+=~/.vim/bundle/Vundle.vim
-call vundle#begin()
+set rtp+=~/.vim/bundle/Vundle.vim  
+call vundle#begin()  
 
 Plugin 'VundleVim/Vundle.vim'  
 Plugin 'Valloric/YouCompleteMe'  
