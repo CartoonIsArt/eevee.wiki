@@ -1,4 +1,6 @@
-Welcome to the blacky wiki!
+Welcome to the blacky wiki!  
+
+[곰돌이 푸도 먹다 질려 김치 찾아 헤멜 만큼 많은 꿀이 담겨있는 깃 꿀팁](https://github.com/mingrammer/git-tips)
 
 [코드리뷰하기](https://emaren84.github.io/blog/archivers/four-nos-of-serious-code-reviewer-kor)  
 [좋은 커밋 메시지](https://item4.github.io/2016-11-01/How-to-Write-a-Git-Commit-Message/)  
