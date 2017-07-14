@@ -1,5 +1,12 @@
 Welcome to the blacky wiki!  
 
+누가 3000번 포트를 쓰고 있나 알아보고 죽이기  
+```
+$ ss -nlp |grep 3000
+tcp LISTEN 0 128 :::3000 :::* users(("node",pid=1111,fd=15))
+$ kill 1111
+```
+
 [곰돌이 푸도 먹다 질려 김치 찾아 헤멜 만큼 많은 꿀이 담겨있는 깃 꿀팁](https://github.com/mingrammer/git-tips)
 
 [코드리뷰하기](https://emaren84.github.io/blog/archivers/four-nos-of-serious-code-reviewer-kor)  
