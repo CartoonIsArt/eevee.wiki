@@ -1,5 +1,12 @@
 Welcome to the blacky wiki!  
 
+위키 수정 후 푸시하기
+```
+git fetch
+git pull origin master
+git push origin master
+```
+
 누가 3000번 포트를 쓰고 있나 알아보고 죽이기  
 ```
 $ ss -nlp |grep 3000
